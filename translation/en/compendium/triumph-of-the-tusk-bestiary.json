@@ -830,6 +830,10 @@
           "name": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.bestiary-family-ability-glossary.Item.BgbSHRdkGH7raOgA]\nPhantom Mount",
           "description": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.bestiary-family-ability-glossary.Item.BgbSHRdkGH7raOgA]\n<p>HP 58; AC 27, Fort +17, Ref +15, Will +14</p>\n<hr />\n<p>The graveknight summons a supernatural mount, as @UUID[Compendium.pf2e.spells-srd.Item.WPKJOhEihhcIm2uQ]{Marvelous Mount} heightened to a rank equal to half the graveknight's level. Unlike <em>marvelous mount</em>, the steed's AC and saving throw bonuses are all 4 lower than the graveknight's, and the steed has one-third the graveknight's Hit Points (rounded down).</p>\n<p>If the steed is destroyed, the graveknight must wait 1 hour before using this ability again.</p>"
         },
+        "action->Ruinous Weapons": {
+          "name": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.bestiary-family-ability-glossary.Item.7jWANvnDmNcQvFve]\nRuinous Weapons",
+          "description": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.bestiary-family-ability-glossary.Item.7jWANvnDmNcQvFve]\n<p>Any weapon the graveknight wields or unarmed attack the graveknight uses gains the effects of the <em>frost</em> weapon rune, in addition to a <em>+1 striking</em> weapon rune.</p>"
+        },
         "action->Weapon Master": {
           "name": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.bestiary-family-ability-glossary.Item.6isn9nqnvfRrC1wW]\nWeapon Master"
         },
@@ -1611,7 +1615,7 @@
         },
         "action->Counting Coup": {
           "name": "Counting Coup",
-          "description": "<p><strong>Trigger</strong> An enemy moves within Otehika's reach</p>\n<hr />\n<p><strong>Effect</strong> Otehika swings their weapon as close to their enemy as they can without touching them, immediately attempting a @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralize} check. On a success, the enemy is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} until the beginning of their next turn.</p>"
+          "description": "<p><strong>Trigger</strong> An enemy moves within Otehika's reach</p>\n<hr />\n<p><strong>Effect</strong> Otehika swings their weapon as close to their enemy as they can without touching them, immediately attempting a [[/act demoralize]] check. On a success, the enemy is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} until the beginning of their next turn.</p>"
         },
         "action->Twin Takedown": {
           "name": "Twin Takedown",
@@ -1696,7 +1700,8 @@
         },
         "action->Mark for Death": {
           "name": "Mark for Death",
-          "description": "<p><strong>Requirements</strong> Paskis can observe the creature she intends to mark</p>\n<hr />\n<p><strong>Effect</strong> Paskis designates a single creature as her mark. This lasts until the mark dies or she uses Mark for Death again. She gains a +2 circumstance bonus to Perception checks to @UUID[Compendium.pf2e.actionspf2e.Item.BlAOM2X92SI6HMtJ]{Seek} the mark and on Deception checks to [[/act feint]] against the mark. In addition, her sneak attacks against her mark deal an additional 2 precision damage.</p>"
+          "description": "<p><strong>Requirements</strong> Paskis can observe the creature she intends to mark</p>\n<hr />\n<p><strong>Effect</strong> Paskis designates a single creature as her mark. This lasts until the mark dies or she uses Mark for Death again. She gains a +2 circumstance bonus to Perception checks to [[/act seek options=target:mark:mark-for-death]] the mark and on Deception checks to [[/act feint]] against the mark. In addition, her sneak attacks against her mark deal an additional 2 precision damage.</p>",
+          "selfEffect": "Effect: Mark for Death"
         },
         "action->Poison Weapon": {
           "name": "Poison Weapon",
@@ -1905,7 +1910,7 @@
         },
         "action->Counting Coup": {
           "name": "Counting Coup",
-          "description": "<p><strong>Trigger</strong> An enemy moves within the Sklar-Quah warrior's reach</p>\n<hr />\n<p><strong>Effect</strong> The Sklar-Quah warrior swings their weapon as close to their enemy as they can without touching them, immediately attempting a @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralize} check. On a success, the enemy is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} until the beginning of their next turn.</p>"
+          "description": "<p><strong>Trigger</strong> An enemy moves within the Sklar-Quah warrior's reach</p>\n<hr />\n<p><strong>Effect</strong> The Sklar-Quah warrior swings their weapon as close to their enemy as they can without touching them, immediately attempting a [[/act demoralize]] check. On a success, the enemy is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} until the beginning of their next turn.</p>"
         },
         "action->Guerrilla Tactics": {
           "name": "Guerrilla Tactics",
@@ -2327,11 +2332,11 @@
         },
         "action->Bellow": {
           "name": "Bellow",
-          "description": "<p>The war aurochs bellows aggressively, attempting a single Intimidation check to @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralize} against all enemies within 30 feet.</p>"
+          "description": "<p>The war aurochs bellows aggressively, attempting a single Intimidation check to [[/act demoralize]] against all enemies within @Template[emanation|distance:30]{30 feet}.</p>"
         },
         "action->Stomp": {
           "name": "Stomp",
-          "description": "<p>The war aurochs strikes the ground with its hooves, causing tremors in a @Template[type:emanation|distance:30]. Creatures in the area must attempt a @Check[reflex|dc:25] save or be knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}.</p>"
+          "description": "<p>The war aurochs strikes the ground with its hooves, causing tremors in a @Template[emanation|distance:30]. Creatures in the area must attempt a @Check[reflex|dc:25|options:area-effect,inflicts:prone] save or be knocked @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone}.</p>"
         },
         "action->Trample": {
           "description": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.UNah0bxXxkcZjxO3]\n<p>Large or smaller, hoof, @Check[reflex|dc:25|basic]</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Trample]</p>"
@@ -2502,7 +2507,7 @@
         },
         "action->Mask of Pain": {
           "name": "Mask of Pain",
-          "description": "<p><strong>Trigger</strong> Yagrekash succeeds at a @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralize} check</p>\n<hr />\n<p><strong>Effect</strong> The creature Demoralized takes @Damage[4d6[mental]] damage and is then temporarily immune to additional damage from Mask of Pain for 24 hours.</p>"
+          "description": "<p><strong>Trigger</strong> Yagrekash succeeds at a [[/act demoralize]] check</p>\n<hr />\n<p><strong>Effect</strong> The creature Demoralized takes @Damage[4d6[mental]] damage and is then temporarily immune to additional damage from Mask of Pain for 24 hours.</p>"
         },
         "action->Warmask of Power": {
           "name": "Warmask of Power",

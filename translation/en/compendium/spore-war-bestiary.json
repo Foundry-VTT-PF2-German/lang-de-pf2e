@@ -521,10 +521,6 @@
           "name": "Compression",
           "description": "<p>A fungal abomination can fit through tight spaces as if it were a Medium creature. While squeezing, it can move at its full speed.</p>"
         },
-        "action->Maddening Cacophony": {
-          "name": "Maddening Cacophony",
-          "description": "<p>60 feet. A shoggoth constantly voices syllables and mutterings that mortals were not meant to hear. A creature entering the aura or starting its turn in the aura must succeed at a @Check[will|dc:38] save or become confused for 1 round ([[/br 2d4 #rounds]]{2d4 rounds} on a critical failure). A creature that successfully saves is temporarily immune for 24 hours.</p>"
-        },
         "action->Constrict": {
           "description": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.g26YiEIfSHCpLocV]\n<p>@Damage[(2d10+15)[bludgeoning]], @Check[fortitude|dc:40|basic]</p>\n<hr />\n<p><em>Note: A DC was not provided for this ability by Paizo. The DC present here is a moderate DC for the creature level according to the Gamemastery Guide creature building Tables.</em></p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Constrict]</p>"
         },
@@ -537,7 +533,8 @@
         },
         "action->Toxic Sporecloud": {
           "name": "Toxic Sporecloud",
-          "description": "<p>10 feet.</p>\n<p><strong>Trigger</strong> The fungal takes any action on its turn</p>\n<hr />\n<p><strong>Effect</strong> The fungal abomination exudes a dangerous cloud of spores that fills a ten-foot emanation around it. Each successive round that a fungal abomination activates this spore cloud, the range of the aura extends by 10 feet, to a maximum distance of 60 feet after six rounds of activity. A creature in the aura or that ends their turn in the aura takes @Damage[8d6[poison]] damage and must attempt a @Check[fortitude|dc:37] save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature takes no damage.</p>\n<p><strong>Success</strong> The creature takes half damage and is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} until the end of their next turn.</p>\n<p><strong>Failure</strong> The creature takes full damage and is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} until the end of their next turn.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Paralyzed} until the end of their next turn.</p>"
+          "description": "<p>10 feet.</p>\n<p><strong>Trigger</strong> The fungal takes any action on its turn</p>\n<hr />\n<p><strong>Effect</strong> The fungal abomination exudes a dangerous cloud of spores that fills a ten-foot emanation around it. Each successive round that a fungal abomination activates this spore cloud, the range of the aura extends by 10 feet, to a maximum distance of 60 feet after six rounds of activity. A creature in the aura or that ends their turn in the aura takes @Damage[8d6[poison]] damage and must attempt a @Check[fortitude|dc:37] save.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature takes no damage.</p>\n<p><strong>Success</strong> The creature takes half damage and is @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} until the end of their next turn.</p>\n<p><strong>Failure</strong> The creature takes full damage and is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} until the end of their next turn.</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Paralyzed} until the end of their next turn.</p>\n<hr />\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.JWCcndHToYH8luab]{Effect: Toxic Sporecloud}</p>",
+          "selfEffect": "Effect: Toxic Cloud"
         }
       }
     },
@@ -723,7 +720,7 @@
         },
         "action->Twist the Hook": {
           "name": "Twist the Hook",
-          "description": "<p>The fungal marsh giant makes a melee Strike with its scythe. If it hits, it twists and yanks the scythe to knock the target @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone} and create an awful wound, dealing @Damage[2d6[persistent,bleed]] damage to the creature.</p>"
+          "description": "<p>The fungal marsh giant makes a melee Strike with its scythe. If it hits, it twists and yanks the scythe to knock the target @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone} and create an awful wound, dealing 2d6 persistent bleed damage to the creature.</p>"
         }
       }
     },
@@ -1598,6 +1595,9 @@
         "spellcastingEntry->Ranger Warden Spells": {
           "name": "Ranger Warden Spells"
         },
+        "equipment->Coyote Cloak (Greater)": {
+          "description": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.equipment-srd.Item.sls3pfkhgCbW723f]\n<p>This dusty coat is made of mangy brown-and-gray coyote fur. You gain a +2 item bonus to Survival checks. If you critically succeed at your Survival check to Subsist, you can feed four times as many additional creatures.</p>"
+        },
         "strike-melee->Katana": {
           "name": "Katana"
         },
@@ -1693,7 +1693,7 @@
         },
         "action->Sinmold Infestation": {
           "name": "Sinmold Infestation",
-          "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:32]</p>\n<p><strong>Maximum Duration</strong> 6 rounds</p>\n<p><strong>Stage 1</strong> @Damage[2d8[poison]] damage (1 round)</p>\n<p><strong>Stage 2</strong> @Damage[3d8[poison]] damage and can hear the thoughts of root rotters within 30 feet as an imprecise sense (1 round)</p>\n<p><strong>Stage 3</strong> as stage 2, but @Damage[4d8[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Doomed 1} (1 round)</p>\n<p><strong>Stage 4</strong> as stage 3, and arise as a root rotter upon death (1 round)</p>"
+          "description": "<p><strong>Saving Throw</strong> @Check[fortitude|dc:32]</p>\n<p><strong>Maximum Duration</strong> 6 rounds</p>\n<p><strong>Stage 1</strong> @Damage[2d8[poison]] damage (1 round)</p>\n<p><strong>Stage 2</strong> @Damage[3d8[poison]] damage and can hear the thoughts of root rotters within 30 feet as an imprecise sense (1 round)</p>\n<p><strong>Stage 3</strong> as stage 2, but @Damage[4d8[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.3uh1r86TzbQvosxv]{Doomed 1} (1 round)</p>\n<p><strong>Stage 4</strong> as stage 3, and arise as a @UUID[Compendium.pf2e.spore-war-bestiary.Actor.blWhrVgjP5rIqb3q]{Root Rotter} upon death (1 round)</p>"
         },
         "action->Spore Purge": {
           "name": "Spore Purge",
@@ -2666,7 +2666,7 @@
         },
         "action->Battle Roar": {
           "name": "Battle Roar",
-          "description": "<p><strong>Frequency</strong> once per minute</p>\n<hr />\n<p><strong>Effect</strong> The vansidieth attempts to @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralize} all foes within 30 feet (rolling one attempt against all enemies' Will DCs). If the vansidieth critically succeeds against at least one enemy, the demon becomes @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Quickened} for 1 round on their next turn and can use the extra action each round to Demoralize or @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{Feint}.</p>"
+          "description": "<p><strong>Frequency</strong> once per minute</p>\n<hr />\n<p><strong>Effect</strong> The vansidieth attempts to [[/act demoralize]] all foes within @Template[emanation|distance:30]{30 feet} (rolling one attempt against all enemies' Will DCs). If the vansidieth critically succeeds against at least one enemy, the demon becomes @UUID[Compendium.pf2e.conditionitems.Item.nlCjDvLMf2EkV2dl]{Quickened} for 1 round on their next turn and can use the extra action each round to Demoralize or [[/act feint]].</p>"
         },
         "action->Leader of the Pack": {
           "name": "Leader of the Pack",
