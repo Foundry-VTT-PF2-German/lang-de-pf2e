@@ -632,7 +632,7 @@
         },
         "action->Agonizing Wail": {
           "name": "Agonizing Wail",
-          "description": "<p>The binumir unleashes a distressing cry that fills others with wrenching sadness. Creatures within 30 feet must attempt a @Check[will|dc:17] save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected and is temporarily immune to Agonizing Wail for 1 minute.</p>\n<p><strong>Success</strong> The target can't use reactions for 1 round.</p>\n<p><strong>Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} and can't use reactions for 1 minute as it sobs uncontrollably. It can attempt a new Will save to end the effect at the end of each of its turns.</p>\n<p><strong>Critical Failure</strong> As failure, but the target can't make saves to end the effect.</p>"
+          "description": "<p>The binumir unleashes a distressing cry that fills others with wrenching sadness. Creatures within 30 feet must attempt a @Check[will|dc:17|options:inflicts:slowed] save.</p>\n<hr />\n<p><strong>Critical Success</strong> The target is unaffected and is temporarily immune to Agonizing Wail for 1 minute.</p>\n<p><strong>Success</strong> The target can't use reactions for 1 round.</p>\n<p><strong>Failure</strong> The target is @UUID[Compendium.pf2e.conditionitems.Item.xYTAsEpcJE1Ccni3]{Slowed 1} and can't use reactions for 1 minute as it sobs uncontrollably. It can attempt a new Will save to end the effect at the end of each of its turns.</p>\n<p><strong>Critical Failure</strong> As failure, but the target can't make saves to end the effect.</p>"
         },
         "action->Dual Assault": {
           "name": "Dual Assault",
@@ -1562,7 +1562,7 @@
         },
         "action->Grasping Bites": {
           "name": "Grasping Bites",
-          "description": "<p>The cobbleswarm attempts an @Check[athletics] check and compares the result to the Fortitude DC of all creatures in its space.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone} and takes @Damage[1d6[bludgeoning]] damage, and is @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restrained} by the cobbleswarm until the end of the cobbleswarm's next turn.</p>\n<p><strong>Success</strong> The creature falls prone, and is @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed} by the cobbleswarm until the creature until the end of the cobbleswarm's next turn.</p>"
+          "description": "<p>The cobbleswarm attempts an @Check[athletics|options:inflicts:prone,inflicts:grabbed,inflicts:restrained] check and compares the result to the Fortitude DC of all creatures in its space.</p>\n<hr />\n<p><strong>Critical Success</strong> The creature falls @UUID[Compendium.pf2e.conditionitems.Item.j91X7x0XSomq8d60]{Prone} and takes @Damage[1d6[bludgeoning]] damage, and is @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restrained} by the cobbleswarm until the end of the cobbleswarm's next turn.</p>\n<p><strong>Success</strong> The creature falls prone, and is @UUID[Compendium.pf2e.conditionitems.Item.kWc1fhmv9LBiTuei]{Grabbed} by the cobbleswarm until the creature until the end of the cobbleswarm's next turn.</p>"
         },
         "action->Pummeling Assault": {
           "name": "Pummeling Assault",
@@ -2060,7 +2060,7 @@
       "items": {
         "action->Explosion": {
           "name": "Explosion",
-          "description": "<p><strong>Trigger</strong> A creature opens the northern door without first disabling the trip wire</p>\n<hr />\n<p><strong>Effect</strong> The statue explodes, spraying shrapnel to the west in a @Template[cone|distance:5] and dealing @Damage[(1d10+7)[piercing],1d10[fire]]{1d10+7 piercing and 1d10 fire} damage to all creatures in the affected area (@Check[reflex|dc:18|basic] save).</p>"
+          "description": "<p><strong>Trigger</strong> A creature opens the northern door without first disabling the trip wire</p>\n<hr />\n<p><strong>Effect</strong> The statue explodes, spraying shrapnel to the west in a @Template[cone|distance:5] and dealing @Damage[(1d10+7)[piercing],1d10[fire]|options:area-damage]{1d10+7 piercing and 1d10 fire} damage to all creatures in the affected area (@Check[reflex|dc:18|basic|options:area-effect] save).</p>"
         }
       }
     },
@@ -2071,7 +2071,7 @@
       "items": {
         "action->Explode": {
           "name": "Explode",
-          "description": "<p><strong>Trigger</strong> 4 rounds pass after the agents' arrival without anyone smothering them</p>\n<hr />\n<p><strong>Effect</strong> The barrels explode, dealing @Damage[(3d6+8)[fire]] damage to everything within a 20-foot radius (@Check[reflex|dc:20|basic|traits:fire] save).</p>"
+          "description": "<p><strong>Trigger</strong> 4 rounds pass after the agents' arrival without anyone smothering them</p>\n<hr />\n<p><strong>Effect</strong> The barrels explode, dealing @Damage[(3d6+8)[fire]|options:area-damage] damage to everything within a 20-foot radius (@Check[reflex|dc:20|basic|traits:fire|options:area-effect] save).</p>"
         }
       }
     },
@@ -2117,7 +2117,7 @@
         },
         "consumable->Purple Worm Venom": {
           "name": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.equipment-srd.Item.iRDCa4OVSTGUD3vi]\nPurple Worm Venom",
-          "description": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.equipment-srd.Item.iRDCa4OVSTGUD3vi]\n<p>Venom from enormous purple worms leaves a victim weakened.</p>\n<hr />\n<p><strong>Activate</strong> <span class=\"action-glyph\">2</span> Interact (Injury)</p>\n<p><strong>Saving Throw</strong> DC 32 Fortitude</p>\nn\n<p><strong>Maximum Duration</strong> 6 rounds</p>\nn\n<p><strong>Stage 1</strong> @Damage[5d6[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} (1 round)</p>\nn\n<p><strong>Stage 2</strong> @Damage[6d6[poison]] damage and enfeebled 2 (1 round)</p>\n<p><strong>Stage 3</strong> @Damage[8d6[poison]] damage and enfeebled 2 (1 round)</p>"
+          "description": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.equipment-srd.Item.iRDCa4OVSTGUD3vi]\n<p>Venom from enormous purple worms leaves a victim weakened.</p>\n<hr />\n<p><strong>Activate</strong> <span class=\"action-glyph\">2</span> Interact (Injury)</p>\n<p><strong>Saving Throw</strong> DC 32 Fortitude</p>\n<p><strong>Maximum Duration</strong> 6 rounds</p>\n<p><strong>Stage 1</strong> @Damage[5d6[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.MIRkyAjyBeXivMa7]{Enfeebled 2} (1 round)</p>\n<p><strong>Stage 2</strong> @Damage[6d6[poison]] damage and enfeebled 2 (1 round)</p>\n<p><strong>Stage 3</strong> @Damage[8d6[poison]] damage and enfeebled 2 (1 round)</p>"
         },
         "action->Purple Worm Venom": {
           "name": "Purple Worm Venom",
@@ -2737,6 +2737,10 @@
         "action->Kharnas's Blessing": {
           "name": "Kharnas's Blessing",
           "description": "<p>The graveknight carves the sigil of Kharnas onto an adjacent @UUID[Compendium.pf2e.conditionitems.Item.eIcWbB5o3pP6OIMe]{Immobilized} or @UUID[Compendium.pf2e.conditionitems.Item.fBnFDH2MTzgFijKf]{Unconscious} creature.</p>\n<p>As long as the creature bears the sigil of Kharnas, it takes a -2 status penalty to saving throws against the abilities of any creature that previously served Kharnas, but it can also freely pass through any hazards that can be bypassed by those bearing the sigil of Kharnas, such as Kharnas's glyphs.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.St2QzqQvKN0IaXxG]{Effect: Kharna's Blessing}</p>"
+        },
+        "action->Ruinous Weapons": {
+          "name": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.bestiary-family-ability-glossary.Item.7jWANvnDmNcQvFve]\nRuinous Weapons",
+          "description": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.bestiary-family-ability-glossary.Item.7jWANvnDmNcQvFve]\n<p>Any weapon the graveknight wields gains the effects of the <em>+1 greater striking</em> and <em>greater flaming</em> runes.</p>"
         },
         "action->Weapon Master": {
           "name": "Weapon Master",
@@ -4403,11 +4407,11 @@
           "name": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.spells-srd.Item.5bTt2CvYHPvaR7QQ]\nPlane Shift (To Material or Shadow)",
           "target": "1 willing creature, or up to 8 willing creatures joining hands"
         },
-        "spell->Hallucinatory Terrain": {
-          "name": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.spells-srd.Item.HBJPsonQnWcC3qdX]\nHallucinatory Terrain"
+        "spell->Hallucinatory Terrain (At Will)": {
+          "name": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.spells-srd.Item.HBJPsonQnWcC3qdX]\nHallucinatory Terrain (At Will)"
         },
-        "spell->Invisibility (At Will; Self)": {
-          "name": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]\nInvisibility (At Will; Self)"
+        "spell->Invisibility (At Will; Self Only)": {
+          "name": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.spells-srd.Item.XXqE1eY3w3z6xJCB]\nInvisibility (At Will; Self Only)"
         },
         "strike-melee->Jaws": {
           "name": "Jaws"
@@ -5524,7 +5528,7 @@
         },
         "action->Enshroud": {
           "name": "Enshroud",
-          "description": "<p><strong>Requirements</strong> The shredskin is grabbing a creature</p>\n<hr />\n<p><strong>Effect</strong> The shredskin attempts to pin the creature and wrap itself around the creature like a shirt. The shredskin rolls an @Check[athletics|against:fortitude] check against the creature's Fortitude DC.</p>\n<p>On a success, the creature becomes @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restrained} and the shredskin can take control of the creature as if using Control Body.</p>\n<p>At the start of its turn, the shredskin can automatically Constrict the enshrouded creature as a free action.</p>\n<p>An enshrouded creature can attempt a [[/act escape dc=16]] check to break free ([[/act escape dc=18]] if the shredskin critically succeeded its Athletics check to Enshroud).</p>"
+          "description": "<p><strong>Requirements</strong> The shredskin is grabbing a creature</p>\n<hr />\n<p><strong>Effect</strong> The shredskin attempts to pin the creature and wrap itself around the creature like a shirt. The shredskin rolls an @Check[athletics|against:fortitude|options:inflicts:restrained] check against the creature's Fortitude DC.</p>\n<p>On a success, the creature becomes @UUID[Compendium.pf2e.conditionitems.Item.VcDeM8A5oI6VqhbM]{Restrained} and the shredskin can take control of the creature as if using Control Body.</p>\n<p>At the start of its turn, the shredskin can automatically Constrict the enshrouded creature as a free action.</p>\n<p>An enshrouded creature can attempt a [[/act escape dc=16]] check to break free ([[/act escape dc=18]] if the shredskin critically succeeded its Athletics check to Enshroud).</p>"
         }
       }
     },
@@ -5910,52 +5914,6 @@
         },
         "strike-melee->Statue Shortsword": {
           "name": "Statue Shortsword"
-        }
-      }
-    },
-    "Svartalfar Killer": {
-      "name": "Svartalfar Killer",
-      "items": {
-        "spellcastingEntry->Innate Arcane Spells": {
-          "name": "Innate Arcane Spells"
-        },
-        "spell->Chill Touch": {
-          "name": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.spells-srd.Item.mAMEt4FFbdqoRnkN]\nChill Touch",
-          "target": "1 living or undead creature"
-        },
-        "spell->Produce Flame": {
-          "name": "Produce Flame",
-          "description": "<p>A small ball of flame appears in the palm of your hand, and you lash out with it either in melee or at range. Make a spell attack roll against your target's AC. This is normally a ranged attack, but you can also make a melee attack against a creature in your unarmed reach.</p>\n<p>On a success, you deal 2d4 fire damage. On a critical success, the target takes double damage and @Damage[(@item.level)d4[persistent,fire]] damage.</p>\n<hr />\n<p><strong>Heightened (+1)</strong> Increase the damage by 1d4 and the persistent damage on a critical hit by 1d4.</p>",
-          "target": "1 creature"
-        },
-        "spell->Ray of Enfeeblement": {
-          "name": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.spells-srd.Item.J7Y7tl0bbdz7TcCc]\nRay of Enfeeblement"
-        },
-        "spell->True Strike": {
-          "name": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.spells-srd.Item.Gb7SeieEvd0pL2Eh]\nTrue Strike"
-        },
-        "weapon->+1 Striking Elven Curve Blade": {
-          "name": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.equipment-srd.Item.mgrabKkyLmvxgLBK]\n+1 Striking Elven Curve Blade"
-        },
-        "consumable->Graveroot": {
-          "description": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.equipment-srd.Item.qQqAY59NgGNoy2xr]\n<p>The opaque white sap from the graveroot shrub clouds the mind.</p>\n<hr />\n<p><strong>Activate</strong> <span class=\"action-glyph\">2</span> Interact (Injury)</p>\n<p><strong>Saving Throw</strong> @Check[fortitude|dc:19]</p>\n<p><strong>Maximum Duration</strong> 4 rounds</p>\n<p><strong>Stage 1</strong> @Damage[1d10[poison]] damage (1 round)</p>\n<p><strong>Stage 2</strong> @Damage[1d12[poison]] damage and @UUID[Compendium.pf2e.conditionitems.Item.e1XGnhKNSQIm5IXg]{Stupefied 1} (1 round)</p>\n<p><strong>Stage 3</strong> @Damage[2d6[poison]] damage and stupefied 2 (1 round)</p>"
-        },
-        "strike-melee->Elven Curve Blade": {
-          "name": "Elven Curve Blade"
-        },
-        "strike-ranged->Crossbow": {
-          "name": "Crossbow"
-        },
-        "action->Shadow Step": {
-          "name": "Shadow Step",
-          "description": "<p>The svartalfar killer fades into shadow, Strides up to twice its Speed, and reforms.</p>\n<p>This movement doesn't trigger reactions, but the svartalfar killer must begin and end in an area of dim light or darkness.</p>"
-        },
-        "action->Sneak Attack": {
-          "description": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.AWvNPE4U0kEJSL1T]\n<p>A svartalfar killer deals an extra 2d6 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} creatures.</p>"
-        },
-        "action->Spell-Imbued Blade": {
-          "name": "Spell-Imbued Blade",
-          "description": "<p>The svartalfar killer chooses @UUID[Compendium.pf2e.spells-srd.Item.gISYsBFby1TiXfBt]{Acid Splash}, @UUID[Compendium.pf2e.spells-srd.Item.6DfLZBl8wKIV03Iq]{Ignition}, @UUID[Compendium.pf2e.spells-srd.Item.J7Y7tl0bbdz7TcCc]{Enfeeble}, or @UUID[Compendium.pf2e.spells-srd.Item.r3NeUnsgt9mS03Sn]{Shocking Grasp} and makes a melee Strike.</p>\n<p>If the svartalfar killer hits, they cast the chosen spell through the weapon at the same target. The spell's attack roll is the same result as the Strike.</p>"
         }
       }
     },
@@ -6440,7 +6398,7 @@
         },
         "action->Shriek": {
           "name": "Shriek",
-          "description": "<p>The vargouille shrieks, its scream so terrible that all non-vargouilles within 60 feet must succeed at a @Check[fortitude|dc:16] save or be @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Paralyzed} for 3 rounds.</p>\n<p>The effect ends early for a creature if the vargouille moves out of sight, moves farther than 60 feet from the creature, or attacks the creature with its fangs.</p>\n<p>After attempting its save, a creature is immune to that particular vargouille's Shriek for 24 hours.</p>"
+          "description": "<p>The vargouille shrieks, its scream so terrible that all non-vargouilles within 60 feet must succeed at a @Check[fortitude|dc:16|options:inflicts:paralyzed] save or be @UUID[Compendium.pf2e.conditionitems.Item.6uEgoh53GbXuHpTF]{Paralyzed} for 3 rounds.</p>\n<p>The effect ends early for a creature if the vargouille moves out of sight, moves farther than 60 feet from the creature, or attacks the creature with its fangs.</p>\n<p>After attempting its save, a creature is immune to that particular vargouille's Shriek for 24 hours.</p>"
         },
         "action->Vargouille Transformation": {
           "name": "Vargouille Transformation",
@@ -6557,9 +6515,6 @@
         "spell->Light": {
           "target": "1 object of 1 Bulk or less, either unattended or possessed by you or a willing ally"
         },
-        "equipment->Poisoner's Staff": {
-          "description": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.equipment-srd.Item.SeZfwtBYwmxKrphR]\n<p>This gnarled staff is covered with thorns and coated with a glistening lacquer that acts as a minor irritant. While holding the staff, you aren't affected by its coating or thorns, and you reduce the DC of your flat checks to overcome persistent poison damage from 15 to 13.</p>\n<hr />\n<p><strong>Activate</strong> @UUID[Compendium.pf2e.actionspf2e.Item.aBQ8ajvEBByv45yz]{Cast a Spell}</p>\n<hr />\n<p><strong>Effect</strong> You expend a number of charges from the staff to cast a spell from its list.</p>\n<p><strong>Craft Requirements</strong> Supply one casting of all listed levels of all listed spells.</p>\n<hr />\n<ul>\n<li><strong>Cantrips</strong> @UUID[Compendium.pf2e.spells-srd.Item.izcxFQFwf3woCnFs]{Guidance}</li>\n<li><strong>1st</strong> @UUID[Compendium.pf2e.spells-srd.Item.QqxwHeYEVylkYjsO]{Detect Poison}, @UUID[Compendium.pf2e.spells-srd.Item.DYdvMZ8G2LiSLVWw]{Spider Sting}</li>\n</ul>"
-        },
         "strike-melee->Dagger": {
           "name": "Dagger"
         },
@@ -6571,7 +6526,7 @@
         },
         "action->Venom Explosion": {
           "name": "Venom Explosion",
-          "description": "<p><strong>Trigger</strong> The venom mage is reduced to 0 Hit Points</p>\n<hr />\n<p><strong>Effect</strong> The venom mage explodes into a cloud of poison within a @Template[burst|distance:20]. The venom mage then reforms at a point they choose within the burst, avoids being knocked out, and remains at 1 Hit Point. The venom mage's wounded value increases by 1 when they use this ability, and they can't use this ability when they're wounded 3 or more. Creatures other than the venom mage within the burst must attempt a Fortitude save.</p>\n<hr />\n<p><strong>Critical Success</strong> No effect.</p>\n<p><strong>Success</strong> The creature is sickened 1.</p>\n<p><strong>Failure</strong> The creature is sickened 2 and cannot recover from the sickened condition while within 20 feet of the venom mage.</p>\n<p><strong>Critical Failure</strong> As failure, but sickened 4.</p>"
+          "description": "<p><strong>Trigger</strong> The venom mage is reduced to 0 Hit Points</p>\n<hr />\n<p><strong>Effect</strong> The venom mage explodes into a cloud of poison within a @Template[burst|distance:20]. The venom mage then reforms at a point they choose within the burst, avoids being knocked out, and remains at 1 Hit Point. The venom mage's @UUID[Compendium.pf2e.conditionitems.Item.Yl48xTdMh3aeQYL2]{Wounded} value increases by 1 when they use this ability, and they can't use this ability when they're wounded 3 or more. Creatures other than the venom mage within the burst must attempt a @Check[fortitude|dc:25|options:area-effect,inflicts:sickened] save.</p>\n<hr />\n<p><strong>Critical Success</strong> No effect.</p>\n<p><strong>Success</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 1}.</p>\n<p><strong>Failure</strong> The creature is @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 2} and cannot recover from the sickened condition while within 20 feet of the venom mage.</p>\n<p><strong>Critical Failure</strong> As failure, but @UUID[Compendium.pf2e.conditionitems.Item.fesd1n5eVhpCSS18]{Sickened 4}.</p>\n<hr />\n<p><em>Note: A DC was not provided for this ability by Paizo. The DC present here is a moderate DC for the creature level according to the Gamemastery Guide creature building Tables.</em></p>"
         },
         "action->Steady Spellcasting": {
           "name": "Steady Spellcasting",
@@ -6904,7 +6859,7 @@
         },
         "action->Go for the Eyes": {
           "name": "Go for the Eyes",
-          "description": "<p>The zrukbat flies up to its Speed and makes a claw Strike at the end of its move.</p>\n<p>If the claw attack hits, the target must succeed on a @Check[fortitude|dc:15] saving throw or be @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Blinded} for 1 round (or blinded for 1 minute on a critical failure). If the Strike was a critical hit, the target's save result is one degree of success worse.</p>"
+          "description": "<p>The zrukbat flies up to its Speed and makes a claw Strike at the end of its move.</p>\n<p>If the claw attack hits, the target must succeed on a @Check[fortitude|dc:15|options:inflicts:blinded] saving throw or be @UUID[Compendium.pf2e.conditionitems.Item.XgEqL1kFApUbl5Z2]{Blinded} for 1 round (or blinded for 1 minute on a critical failure). If the Strike was a critical hit, the target's save result is one degree of success worse.</p>"
         }
       }
     }

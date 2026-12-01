@@ -710,7 +710,7 @@
         },
         "action->Primal Roar": {
           "name": "Primal Roar",
-          "description": "<p>The eidolon attempts to @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralize} each enemy within 30 feet; these Demoralize attempts don't take any penalty for not sharing a language.</p>"
+          "description": "<p>The eidolon attempts to [[/act demoralize]] each enemy within @Template[emanation|distance:30]{30 feet}; these Demoralize attempts don't take any penalty for not sharing a language.</p>"
         },
         "action->Rend": {
           "description": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.3JOi2cMcGhT3eze1]\n<p>Claw</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.Rend]</p>"
@@ -3039,7 +3039,8 @@
         },
         "action->Mark for Death": {
           "name": "Mark for Death",
-          "description": "<p>The executioner marks a single creature they can see for death. The first time each round the executioner Strikes that creature, the Strike deals an extra 1d12 precision damage.</p>\n<p>The creature remains marked for death until the executioner is knocked out, marks a different creature for death, or the encounter ends.</p>"
+          "description": "<p>The executioner marks a single creature they can see for death. The first time each round the executioner Strikes that creature, the Strike deals an extra 1d12 precision damage.</p>\n<p>The creature remains marked for death until the executioner is knocked out, marks a different creature for death, or the encounter ends.</p>",
+          "selfEffect": "Effect: Mark for Death"
         }
       }
     },
@@ -3235,7 +3236,7 @@
           "description": "<p>The false priest convinces someone of their omnipotence by attempting a @Check[deception|against:will] check compared to the creature's Will DC.</p>\n<p>If successful, the target gains 1d8+4 temporary Hit Points that last for 1 hour or until the false priest removes them by rebuking the target, whichever occurs first.</p>\n<p>@UUID[Compendium.pf2e.bestiary-effects.Item.GXQg0rAJGgk7Kfx9]{Effect: Fickle Prophecy}</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.AWvNPE4U0kEJSL1T]\n<p>The false priest deals an extra 1d6 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} creatures. This increases to 2d6 precision damage against creatures off-guard due to the false priest's @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{Feint} or deceiver's surprise.</p>"
+          "description": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.AWvNPE4U0kEJSL1T]\n<p>The false priest deals an extra 1d6 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} creatures. This increases to 2d6 precision damage against creatures off-guard due to the false priest's [[/act feint]] or deceiver's surprise.</p>"
         },
         "action->The Jig Is Up": {
           "name": "The Jig Is Up",
@@ -3659,7 +3660,7 @@
         },
         "action->Distracting Trick": {
           "name": "Distracting Trick",
-          "description": "<p><strong>Requirements</strong> The gambling companion is wielding cards or dice</p>\n<hr />\n<p><strong>Effect</strong> The gambling companion performs a quick trick with the cards or dice to @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{Feint}, then makes a beak Strike against the same target. If the Feint succeeds, the Strike deals an additional 1d6 precision damage.</p>"
+          "description": "<p><strong>Requirements</strong> The gambling companion is wielding cards or dice</p>\n<hr />\n<p><strong>Effect</strong> The gambling companion performs a quick trick with the cards or dice to [[/act feint]], then makes a beak Strike against the same target. If the Feint succeeds, the Strike deals an additional 1d6 precision damage.</p>"
         },
         "lore->Games Lore": {
           "name": "Games Lore"
@@ -6248,11 +6249,11 @@
         },
         "action->Let 'em Have It!": {
           "name": "Let 'em Have It!",
-          "description": "<p><span class=\"action-glyph\">1</span> to <span class=\"action-glyph\">3</span></p>\n<p><strong>Frequency</strong> once per round</p>\n<hr />\n<p><strong>Effect</strong> The mercenary band engages in a coordinated attack with its wide array of melee weapons against each enemy in a @Template[type:emanation|distance:5] with a @Check[reflex|dc:25|basic|options:area-effect] save. The damage depends on the number of actions.</p>\n<p><span class=\"action-glyph\">1</span> @Damage[(1d8+2)[bludgeoning]|options:area-damage], @Damage[(1d8+2)[piercing]|options:area-damage]{piercing}, or @Damage[(1d8+2)[slashing]|options:area-damage]{slashing}</p>\n<p><span class=\"action-glyph\">2</span> @Damage[(3d8+4)[bludgeoning]|options:area-damage], @Damage[(3d8+4)[piercing]|options:area-damage]{piercing}, or @Damage[(3d8+4)[slashing]|options:area-damage]{slashing}</p>\n<p><span class=\"action-glyph\">3</span> @Damage[(4d8+6)[bludgeoning]|options:area-damage], @Damage[(4d8+6)[piercing]|options:area-damage]{piercing}, or @Damage[(4d8+6)[slashing]|options:area-damage]{slashing}</p>"
+          "description": "<p><span class=\"action-glyph\">1</span> to <span class=\"action-glyph\">3</span></p>\n<p><strong>Frequency</strong> once per round</p>\n<hr />\n<p><strong>Effect</strong> The mercenary band engages in a coordinated attack with its wide array of melee weapons against each enemy in a @Template[type:emanation|distance:5] with a @Check[reflex|dc:25|basic|options:area-effect] save. The damage depends on the number of actions.</p>\n<p><span class=\"action-glyph\">1</span> @Damage[(1d8+2)[untyped]|options:area-damage]</p>\n<p><span class=\"action-glyph\">2</span> @Damage[(3d8+4)[untyped]|options:area-damage]</p>\n<p><span class=\"action-glyph\">3</span> @Damage[(4d8+6)[untyped]|options:area-damage]</p>"
         },
         "action->Ready... Fire!": {
           "name": "Ready... Fire!",
-          "description": "<p>The mercenary band draws or reloads their bows, crossbows, and slings, then launches a ranged attack in the form of a volley. This volley is a @Template[type:burst|distance:10] within 120 feet that deals @Damage[(2d8+4)[piercing]|options:area-damage] or @Damage[(2d8+4)[bludgeoning]|options:area-damage]{bludgeoning} damage with a @Check[reflex|dc:25|basic|options:area-effect] save. When the mercenary band is reduced to 2 or fewer segments, this area decreases to a @Template[type:burst|distance:5].</p>"
+          "description": "<p>The mercenary band draws or reloads their bows, crossbows, and slings, then launches a ranged attack in the form of a volley. This volley is a @Template[type:burst|distance:10] within 120 feet that deals @Damage[(2d8+4)[untyped]|options:area-damage] damage with a @Check[reflex|dc:25|basic|options:area-effect] save. When the mercenary band is reduced to 2 or fewer segments, this area decreases to a @Template[type:burst|distance:5].</p>"
         },
         "action->Spoils of War": {
           "name": "Spoils of War",
@@ -8390,7 +8391,7 @@
           "description": "<p><strong>Requirements</strong> The street musician is playing their instrument</p>\n<hr />\n<p><strong>Effect</strong> The street musician attempts a @Check[type:performance|against:will|options:inflicts:fascinated,inflicts:off-guard] check compared to the Will DC of an observer within 30 feet. On a success, the target is @UUID[Compendium.pf2e.conditionitems.Item.AdPVz7rbaVSRxHFg]{Fascinated} by the street musician and @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} for 1 round.</p>"
         },
         "action->Sneak Attack": {
-          "description": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.AWvNPE4U0kEJSL1T]\n<p>The street musician deals an additional 1d4 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} creatures. This increases to 1d6 against creatures off-guard due to the street musician's @UUID[Compendium.pf2e.actionspf2e.Item.QNAVeNKtHA0EUw4X]{Feint} or distracting drone.</p>"
+          "description": "<Compendium> tag will get replaced with text from compendium entry @UUID[Compendium.pf2e.bestiary-ability-glossary-srd.Item.AWvNPE4U0kEJSL1T]\n<p>The street musician deals an additional 1d4 precision damage to @UUID[Compendium.pf2e.conditionitems.Item.AJh5ex99aV6VTggg]{Off-Guard} creatures. This increases to 1d6 against creatures off-guard due to the street musician's [[/act feint]] or distracting drone.</p>"
         }
       }
     },
@@ -9417,7 +9418,7 @@
         },
         "action->Noble Pride": {
           "name": "Noble Pride",
-          "description": "<p><strong>Trigger</strong> An opponent attempts to @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralize} the veteran noble or one of the noble's allies within 30 feet</p>\n<hr />\n<p><strong>Effect</strong> The veteran noble attempts to Demoralize the triggering opponent before the opponent rolls. On a critical success, the triggering action is disrupted as well.</p>"
+          "description": "<p><strong>Trigger</strong> An opponent attempts to @UUID[Compendium.pf2e.actionspf2e.Item.2u915NdUyQan6uKF]{Demoralize} the veteran noble or one of the noble's allies within 30 feet</p>\n<hr />\n<p><strong>Effect</strong> The veteran noble attempts to [[/act demoralize]] the triggering opponent before the opponent rolls. On a critical success, the triggering action is disrupted as well.</p>"
         },
         "action->Tactical Command": {
           "name": "Tactical Command",
